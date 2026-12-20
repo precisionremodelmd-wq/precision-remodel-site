@@ -48,6 +48,8 @@ Add roughly 4 to 6 inches if you want to account for wall thickness and framing 
 
 ## Step 3: The Basement — Where Most Answers Live
 
+![Basement ceiling corner where plywood subfloor meets a floor joist beside a painted block wall](/images/blog/water-stained-plywood-and-framing-in-a-corner-besi-1bb0137b.jpg "Looking up in a basement shows the floor framing and subfloor that sit under the rooms above.")
+
 Look up at the ceiling at the spot you marked.
 
 **Which way do the floor joists run?**
@@ -88,6 +90,8 @@ Go to the floor above your target wall and figure out what's sitting on top of i
 **Is there a large opening above?** A wide cased opening, a bay of windows, or a header on the floor above concentrates its load onto whatever is under each end of that header. If one of those ends lands on your wall, that wall has a point load on it.
 
 ## Step 5: The Attic
+
+![Underside of roof sheathing in an attic with a wood rafter, pink insulation, and framing](/images/blog/nail-tips-protruding-through-osb-roof-sheathing-al-1641745b.jpg "An attic view showing the roof rafters, sheathing, and insulation you will be looking at.")
 
 If your target wall is on the top floor, the attic is your basement equivalent.
 
