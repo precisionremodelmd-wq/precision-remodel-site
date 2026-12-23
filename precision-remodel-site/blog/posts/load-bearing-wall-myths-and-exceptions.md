@@ -8,8 +8,14 @@ excerpt: "Truss roofs, balloon framing, Baltimore rowhomes, and the rules of thu
 metaDescription: "Five load-bearing wall myths, plus truss roofs, balloon framing, and Baltimore rowhomes, where rules of thumb fail before you plan a wall removal."
 metaTitle: "Load-Bearing Wall Myths and Exceptions | Precision Remodel"
 author: "Precision Remodel LLC"
-readTime: "8 min read"
+readTime: "9 min read"
 ---
+
+## What is a load-bearing wall in a house?
+
+A load-bearing wall carries the weight of the floors, roof or walls above it down to the foundation. Removing or opening one changes how that weight travels, so it needs a structural plan. A licensed engineer should confirm which walls in your house are load-bearing before any work is priced.
+
+For what removal involves once you know, see [load-bearing wall removal: cost, permits and process](/blog/removing-a-load-bearing-wall-cost-permits-process).
 
 # Load-Bearing Wall Myths and the Exceptions That Fool People
 
@@ -131,3 +137,9 @@ If your walkthrough put your wall in the "probably non-structural" column and no
 ---
 
 *Precision Remodel LLC is a licensed Maryland general contractor (MHIC #151439). Jonathan is also a licensed Maryland home inspector, which means he spends as much time finding other people's structural shortcuts as he does building things. If your house falls into one of the exception categories above, [let's take a look before you plan around it](/contact.html).*
+
+## Planning to open up a wall in your house?
+
+If you are thinking about removing or opening a wall, start by finding out which walls are structural. We will help you plan the scope, bring in an engineer where one is needed, and flag what inspectors look for. Pricing depends on the scope of the work.
+
+**Request an estimate** from Precision Remodel to talk through your project.
