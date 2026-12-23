@@ -5,11 +5,13 @@ date: "2026-08-13"
 category: "Structural"
 tags: ["how to tell if a wall is load bearing", "is my wall load bearing", "floor joist direction load bearing", "load bearing wall basement beam", "check if wall is structural"]
 excerpt: "A step-by-step method for checking whether a wall is structural — basement, attic, and floor plan clues you can gather yourself in about 30 minutes."
-metaDescription: "A step-by-step method for checking whether a wall is structural — basement, attic, and floor plan clues you can gather yourself in about 30 minutes."
-metaTitle: "How to Tell If a Wall Is Load Bearing: 7-Step Walkthrough"
+metaDescription: "A load-bearing wall carries the weight above it down to the foundation. Learn the signs to look for and when a licensed engineer needs to confirm it."
+metaTitle: "What Is a Load-Bearing Wall? Signs and When to Call an Engineer"
 author: "Precision Remodel LLC"
-readTime: "8 min read"
+readTime: "9 min read"
 ---
+
+A load-bearing wall carries the weight of the floors, roof or walls above it down to the foundation. Removing or cutting one without a plan can cause sagging or cracking. Whether a wall is load-bearing is a structural question, so a licensed engineer should confirm it before any work starts.
 
 # How to Tell If a Wall Is Load Bearing: The Room-by-Room Walkthrough
 
